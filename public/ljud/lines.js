@@ -21,7 +21,6 @@ window.__ROST = {
  "Varmt vatten löser socker snabbast, för molekylerna rör sig snabbare.": "3d9d03200d",
  "Nivå 2. Vattnets väg. I mark och växter transporterar vattnet ämnen. Vilket svar stämmer?": "a7c1a8579d",
  "Inte riktigt. Tänk på att vatten rör sig uppåt i växten och att ämnen följer med vattnet.": "3c8950472b",
- "Hur kommer vattnet från marken upp till trädets löv?": "e6728cb423",
  "Rätt! Rötterna tar upp vatten ur marken. Vattnet dras uppåt i smala rör i stjälken, och när vatten avdunstar från bladen sugs nytt vatten upp.": "7e9dff3e12",
  "Rötterna tar upp vattnet, och det dras uppåt i stjälken till bladen.": "381ff53615",
  "Du ställer en vit blomma i vatten som du färgat rött. Vad händer med kronbladen?": "ea1d69b34f",
@@ -39,8 +38,6 @@ window.__ROST = {
  "Nivå 3. I kroppen. Vatten transporterar ämnen i din kropp. Vilket svar stämmer?": "c98a69deb0",
  "Inte riktigt. Tänk på att blodet till största delen består av vatten och att njurarna arbetar med vatten.": "2e5f6e4e32",
  "Vad är det mesta av blodet?": "dda8294494",
- "Rätt! Blodet är mest vatten. Syre och näring är lösta i vattnet och transporteras runt i kroppen.": "6edaba0300",
- "Blodet består mest av vatten, och syre och näring är lösta i det.": "e16c54355c",
  "Vad gör njurarna?": "7e93353387",
  "Rätt! Njurarna filtrerar blodet. Avfall och överskottsvatten lämnar kroppen som urin.": "e470ff855d",
  "Njurarna renar blodet och bildar urin av vatten och avfall.": "53df219673",
@@ -52,5 +49,8 @@ window.__ROST = {
  "Svetten avdunstar och kyler kroppen när den lämnar huden.": "a41921fd87",
  "Hur stor del av en vuxen människas kropp är vatten?": "096822e578",
  "Rätt! Ungefär 60 procent av en vuxen kropp är vatten. Därför behöver vi dricka varje dag, särskilt när det är varmt.": "d0d05b9826",
- "Ungefär 60 procent av en vuxen kropp är vatten.": "9d066a2acb"
+ "Ungefär 60 procent av en vuxen kropp är vatten.": "9d066a2acb",
+ "Hur kommer vattnet från marken upp till en växts blad?": "6e1008d8d4",
+ "Rätt! Blodet är mest vatten. Näringen är löst i vattnet, och syret bärs av de röda blodkropparna.": "ed0d3b1e96",
+ "Blodet består mest av vatten. I det förs näring och syre runt i kroppen.": "346ee2ff36"
 };

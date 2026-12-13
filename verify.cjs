@@ -18,7 +18,7 @@ const FACIT = [
   ['Mineraler och näring löses i vattnet och följer med upp', 'Vattnet värmer upp jorden', 'Vattnet gör rötterna tyngre'],
   ['Det avdunstar från bladen', 'Det stannar kvar i stjälken för alltid', 'Det blir socker i bladen'],
   ['Utan vatten tappar bladen spänsten och näringen slutar komma', 'Bladen har ätit upp sig själva', 'Rötterna fryser'],
-  ['Vatten, med näring och syre löst i sig', 'Socker', 'Luft'],
+  ['Vatten, som för näring och syre runt i kroppen', 'Socker', 'Luft'],
   ['De renar blodet och bildar urin av vatten och avfall', 'De pumpar blodet runt kroppen', 'De fyller lungorna med luft'],
   ['Njurarna sparar vatten, så avfallet blir mer koncentrerat', 'Kroppen färgar urinen med socker', 'Njurarna slutar arbeta'],
   ['Den avdunstar från huden och kyler kroppen', 'Den värmer kroppen', 'Den stannar kvar och torkar aldrig'],

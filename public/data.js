@@ -39,7 +39,7 @@
       intro: 'Nivå 2. Vattnets väg. I mark och växter transporterar vattnet ämnen. Vilket svar stämmer?',
       fel1: 'Inte riktigt. Tänk på att vatten rör sig uppåt i växten och att ämnen följer med vattnet.',
       uppgifter: [
-        { q: 'Hur kommer vattnet från marken upp till trädets löv?',
+        { q: 'Hur kommer vattnet från marken upp till en växts blad?',
           svar: ['Rötterna tar upp det och det dras uppåt i stjälken', 'Löven suger vatten direkt ur luften', 'Vattnet hoppar mellan grenarna'], ratt: 0,
           bra: 'Rätt! Rötterna tar upp vatten ur marken. Vattnet dras uppåt i smala rör i stjälken, och när vatten avdunstar från bladen sugs nytt vatten upp.',
           fel2: 'Rötterna tar upp vattnet, och det dras uppåt i stjälken till bladen.' },
@@ -68,9 +68,9 @@
       fel1: 'Inte riktigt. Tänk på att blodet till största delen består av vatten och att njurarna arbetar med vatten.',
       uppgifter: [
         { q: 'Vad är det mesta av blodet?',
-          svar: ['Vatten, med näring och syre löst i sig', 'Socker', 'Luft'], ratt: 0,
-          bra: 'Rätt! Blodet är mest vatten. Syre och näring är lösta i vattnet och transporteras runt i kroppen.',
-          fel2: 'Blodet består mest av vatten, och syre och näring är lösta i det.' },
+          svar: ['Vatten, som för näring och syre runt i kroppen', 'Socker', 'Luft'], ratt: 0,
+          bra: 'Rätt! Blodet är mest vatten. Näringen är löst i vattnet, och syret bärs av de röda blodkropparna.',
+          fel2: 'Blodet består mest av vatten. I det förs näring och syre runt i kroppen.' },
         { q: 'Vad gör njurarna?',
           svar: ['De renar blodet och bildar urin av vatten och avfall', 'De pumpar blodet runt kroppen', 'De fyller lungorna med luft'], ratt: 0,
           bra: 'Rätt! Njurarna filtrerar blodet. Avfall och överskottsvatten lämnar kroppen som urin.',
